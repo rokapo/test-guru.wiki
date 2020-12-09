@@ -1,0 +1,1 @@
+![](https://github.com/robert491/test-guru/blob/association/diagram.png)
